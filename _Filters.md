@@ -1,0 +1,3 @@
+[Resize]
+[Crop]
+[Pixelize]
